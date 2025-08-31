@@ -1,0 +1,66 @@
+body {
+  font-family: Arial, sans-serif;
+  background: url("https://4kwallpapers.com/images/walls/thumbs_3t/14420.png") no-repeat center center fixed;
+  background-size: cover;  /* Makes image cover the whole screen */
+  display: flex;
+  justify-content: bottom;
+  align-items: bottom;
+  height: 100vh;
+  margin: 0;
+}
+
+.login-container {
+  background: rgba(255, 255, 255, 0.2); /* transparent */
+  backdrop-filter: blur(10px); /* blur effect */
+  -webkit-backdrop-filter: blur(10px); /* safari support */
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0px 4px 20px rgba(0,0,0,0.4);
+  width: 360px;
+  text-align: center;
+  border: 1px solid rgba(255,255,255,0.3); /* glass border */
+}
+
+.login-container h2 {
+	font-size:15mm;
+  margin-bottom: 20px;
+  color: #fff; /* white text to contrast background */
+  font-weight: bold;
+}
+
+.login-container input {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 5px;
+  outline: none;
+}
+
+.login-container input::placeholder {
+  color: #555;
+}
+
+.login-container button {
+  width: 100%;
+  padding: 10px;
+  background: rgba(0, 120, 215, 0.9);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.3s;
+}
+
+.login-container button:hover {
+  background: rgba(0, 95, 163, 0.9);
+}
+
+/* Om Namah Shivaya text */
+.welcome {
+  font-size: 10mm;  /* as you requested */
+  color: white;
+  text-shadow: 0 0 15px cyan, 0 0 30px red;
+  margin: 5px 0;
+}
